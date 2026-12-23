@@ -69,6 +69,7 @@ p.lede.center{margin-left:auto;margin-right:auto}
 .band.dark{background:var(--ink);color:#F6EFE2;border-bottom-color:var(--red)}
 .band.dark .kicker{color:var(--gold)}
 .band.dark .subnote{color:#C9BEA9}
+.band.dark .lede{color:#C9BEA9}
 .band:last-of-type{border-bottom:none}
 
 /* step cards */
