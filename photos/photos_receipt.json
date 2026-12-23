@@ -12,26 +12,26 @@
   {
    "file": "photo-1.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjaQnkIKwlKQtRWgGLpaBRycMcxZOrAygwdCnl-qeUYA5CRv2Rr3LVfjUsb5ROIPkTfYB32OfAIxEYbvfVEJJbsBgnV_9hZzH4diTMF8gpS98eCf5aqUs0dRVRgH10NqvURJ7T3F1aPv78=w900-h675-p-k-no",
-   "bytes": 199124,
+   "bytes": 100662,
    "w": 900,
    "h": 675,
-   "sha256": "001f836b3c357f65"
+   "sha256": "255e023ee769f642ae583439a617f3970b9a1c7130e24c7a73558f97cc5612e1"
   },
   {
    "file": "photo-2.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjfA2UfDHDwPgn8g7JYWyCTCbPnO24WVc-oxqvTPlP0LhBA025ZoN2nQgc8G91EebOZlvTVZ-o-57n4N5bUBy1a5Vfy0e0OX11UuDnZJ2npbnHIBK06X2lYQC8IY14L770MEamFFWP3v-c=w900-h675-p-k-no",
-   "bytes": 147696,
+   "bytes": 92936,
    "w": 900,
    "h": 675,
-   "sha256": "7a33457b46456066"
+   "sha256": "ed0279876c923ec4a4c250607e8b550ac102bb418285b78feac1f6cc336018f3"
   },
   {
    "file": "photo-3.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjdm6J7Uq5R87Cj4BeREUiZc-Aj-hvXPGhlGoMAracLiuRT6F37eHE69doYP2CL0rVDJ1VOCM0Q4bFDNTZQpt6jYVlsan1CwGn6jGsIEHUPnJU4x9zS7b6HAPfFO1xfab5cHs4jDcIpSDH0=w900-h675-p-k-no",
-   "bytes": 241684,
+   "bytes": 120190,
    "w": 900,
    "h": 675,
-   "sha256": "1b437deda5ed0a95"
+   "sha256": "0a57bb9920dd8adc18a38e0fd50d34a57c6a75c16255e6d16b035851b5ab8e42"
   },
   {
    "file": "photo-4.jpg",
@@ -39,23 +39,23 @@
    "bytes": 63493,
    "w": 900,
    "h": 675,
-   "sha256": "df49694c2e497148"
+   "sha256": "df49694c2e49714806b89755943bbad65adc218856762197e2ef6d5a01f10c15"
   },
   {
    "file": "photo-5.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1e7jIOalZrwrD5nKxuz5xZumkb9AVYt1e8Dsn1Y2qshcutc10nKEH1mOe2i2GCkC4DNgReT0wbmME5Txn7Nm8r7le3PHc4cKSRTrRbPFvB1-13i5uxHjdojGImd6CH4-QoWq8YbHlZTNx=w900-h675-p-k-no",
-   "bytes": 128120,
+   "bytes": 102284,
    "w": 900,
    "h": 675,
-   "sha256": "df026b18d1f4fa42"
+   "sha256": "0ce7c585122b4da2a92ee1d4d30a718aba047aa8f86094c97c0de15c9b7168e8"
   },
   {
    "file": "photo-6.jpg",
    "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCBpDcuy3VfXaXPuh1aqCLOZolZmNodi2ONGpe_hMjMZ8B-lUAsKYsy4cxMkyBKBy_fIu1IZvxxWtiMNOKeKqkKye2jDaFmXAwaxYB5FKKfQ9jyj6f57SFY0h-jCrP6jyQYbb9kIxNOKUR=w900-h675-p-k-no",
-   "bytes": 194127,
+   "bytes": 97842,
    "w": 900,
    "h": 675,
-   "sha256": "f43eb7b7420a75d0"
+   "sha256": "75df22458d87cf876c92a234b4d48e952ea7d840c9663ae5e9e565c0b36fcaac"
   }
  ],
  "photos_available_on_listing": 9
