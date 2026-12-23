@@ -23,6 +23,7 @@ const PAGES = {
 };
 
 const ASSET_TYPES = {
+  ".html": "text/html; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".png": "image/png",
@@ -165,7 +166,9 @@ function fileResp(res, file, status = 200) {
   const ext = path.extname(file).toLowerCase();
   const type = ASSET_TYPES[ext] || "application/octet-stream";
   const data = fs.readFileSync(file);
-  const cache = ext === ".css" ? "public, max-age=0, must-revalidate" : "public, max-age=86400";
+  const cache = ext === ".css" ? "public, max-age=0, must-revalidate"
+    : ext === ".html" ? "public, max-age=300, must-revalidate"
+    : "public, max-age=86400";
   res.writeHead(status, { "Content-Type": type, "Cache-Control": cache, "Content-Length": data.length });
   res.end(data);
 }
