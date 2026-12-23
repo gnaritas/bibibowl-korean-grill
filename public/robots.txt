@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /open
+Disallow: /thanks
+Disallow: /404
+
+Sitemap: https://bibibowl-korean-grill-demo.up.railway.app/sitemap.xml

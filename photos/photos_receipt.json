@@ -1,0 +1,62 @@
+{
+ "slug": "bibibowl-korean-grill",
+ "biz": "bibibowl Korean Grill",
+ "detail_name": "bibibowl Korean Grill",
+ "matched_name": "bibibowl Korean Grill",
+ "matched_addr": "1943 I-2, Pharr, TX 78577",
+ "fid": "0x8665a1f24393e385:0xf046c3f46a5a49cf",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-22T17:17:21-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjaQnkIKwlKQtRWgGLpaBRycMcxZOrAygwdCnl-qeUYA5CRv2Rr3LVfjUsb5ROIPkTfYB32OfAIxEYbvfVEJJbsBgnV_9hZzH4diTMF8gpS98eCf5aqUs0dRVRgH10NqvURJ7T3F1aPv78=w900-h675-p-k-no",
+   "bytes": 199124,
+   "w": 900,
+   "h": 675,
+   "sha256": "001f836b3c357f65"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjfA2UfDHDwPgn8g7JYWyCTCbPnO24WVc-oxqvTPlP0LhBA025ZoN2nQgc8G91EebOZlvTVZ-o-57n4N5bUBy1a5Vfy0e0OX11UuDnZJ2npbnHIBK06X2lYQC8IY14L770MEamFFWP3v-c=w900-h675-p-k-no",
+   "bytes": 147696,
+   "w": 900,
+   "h": 675,
+   "sha256": "7a33457b46456066"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wjdm6J7Uq5R87Cj4BeREUiZc-Aj-hvXPGhlGoMAracLiuRT6F37eHE69doYP2CL0rVDJ1VOCM0Q4bFDNTZQpt6jYVlsan1CwGn6jGsIEHUPnJU4x9zS7b6HAPfFO1xfab5cHs4jDcIpSDH0=w900-h675-p-k-no",
+   "bytes": 241684,
+   "w": 900,
+   "h": 675,
+   "sha256": "1b437deda5ed0a95"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSrst3Zpr-fvl-5kys1yCJ06cFRPMzdBaNKKP_YRMi4wLcm8DDLyUuVqxP8GVW7rJxWD569120yrNSVhyqspgF9JxUqsaiB0tiQGcuvN8nASqg1A5X8L0BWVREh2n6jKE8BUcgcoJakq9M=w900-h675-p-k-no",
+   "bytes": 63493,
+   "w": 900,
+   "h": 675,
+   "sha256": "df49694c2e497148"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1e7jIOalZrwrD5nKxuz5xZumkb9AVYt1e8Dsn1Y2qshcutc10nKEH1mOe2i2GCkC4DNgReT0wbmME5Txn7Nm8r7le3PHc4cKSRTrRbPFvB1-13i5uxHjdojGImd6CH4-QoWq8YbHlZTNx=w900-h675-p-k-no",
+   "bytes": 128120,
+   "w": 900,
+   "h": 675,
+   "sha256": "df026b18d1f4fa42"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCBpDcuy3VfXaXPuh1aqCLOZolZmNodi2ONGpe_hMjMZ8B-lUAsKYsy4cxMkyBKBy_fIu1IZvxxWtiMNOKeKqkKye2jDaFmXAwaxYB5FKKfQ9jyj6f57SFY0h-jCrP6jyQYbb9kIxNOKUR=w900-h675-p-k-no",
+   "bytes": 194127,
+   "w": 900,
+   "h": 675,
+   "sha256": "f43eb7b7420a75d0"
+  }
+ ],
+ "photos_available_on_listing": 9
+}
